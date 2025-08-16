@@ -1,4 +1,4 @@
-This page outlines the performance and reliability evaluation of PyDrugLogics (Python) and DrugLogics (Java), using the CASCADE 1.0 signaling network ![alt](url)and the experimentally observed synergy labels from [Flobak et al.(2015)](https://doi.org/10.1371/journal.pcbi.1004426).
+This page outlines the performance and reliability evaluation of PyDrugLogics (Python) and DrugLogics (Java), using the CASCADE 1.0 signaling network and the experimentally observed synergy labels from [Flobak et al.(2015)](https://doi.org/10.1371/journal.pcbi.1004426).
 
 ## Runtime Comparison
 
